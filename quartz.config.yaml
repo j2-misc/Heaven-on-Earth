@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: heaven-on-earth.pages.dev
+  baseUrl: heaven-on-earth-3l1.pages.dev
   ignorePatterns:
     - private
     - templates
